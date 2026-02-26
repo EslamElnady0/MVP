@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DesignArchMvcDay1</string>
+    <string name="empty" />
+    <string name="get_all_products">Get All Products</string>
+    <string name="get_fav_products">Get Fav Products</string>
+    <string name="exit">exit</string>
+    <string name="delete_product">Delete Product</string>
+    <string name="add_to_favorite">Add To Favourites</string>
+</resources>
